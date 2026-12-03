@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.service.download;
+package testSaveMp.testSaveMp.service.download;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.PageRequest;
@@ -8,8 +8,8 @@ import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.multipart.MultipartFile;
 import testSaveMp.testSaveMp.model.Category;
 import testSaveMp.testSaveMp.model.Item;
-import testSaveMp.testSaveMp.server.repository.CategoryRepository;
-import testSaveMp.testSaveMp.server.repository.ItemRepository;
+import testSaveMp.testSaveMp.repository.CategoryRepository;
+import testSaveMp.testSaveMp.repository.ItemRepository;
 
 import java.io.File;
 import java.io.IOException;

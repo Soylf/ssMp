@@ -1,10 +1,10 @@
-package testSaveMp.testSaveMp.server.controller;
+package testSaveMp.testSaveMp.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
-import testSaveMp.testSaveMp.server.service.download.DownloadService;
+import testSaveMp.testSaveMp.service.download.DownloadService;
 
 import java.io.IOException;
 import java.util.List;

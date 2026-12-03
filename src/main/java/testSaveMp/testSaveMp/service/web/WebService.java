@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.service.web;
+package testSaveMp.testSaveMp.service.web;
 
 import org.telegram.telegrambots.meta.api.objects.User;
 import testSaveMp.testSaveMp.model.dto.ItemDto;

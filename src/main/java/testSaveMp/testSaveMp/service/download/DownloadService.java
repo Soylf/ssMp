@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.service.download;
+package testSaveMp.testSaveMp.service.download;
 
 import org.springframework.web.multipart.MultipartFile;
 

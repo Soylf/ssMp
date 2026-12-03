@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.service.web;
+package testSaveMp.testSaveMp.service.web;
 
 import lombok.AllArgsConstructor;
 import org.springframework.data.domain.PageRequest;
@@ -7,11 +7,11 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.telegram.telegrambots.meta.api.objects.User;
 import testSaveMp.testSaveMp.model.Item;
-import testSaveMp.testSaveMp.model.UserModel;
+import testSaveMp.testSaveMp.model.TelegramUserModel;
 import testSaveMp.testSaveMp.model.dto.ItemDto;
-import testSaveMp.testSaveMp.server.repository.CategoryRepository;
-import testSaveMp.testSaveMp.server.repository.ItemRepository;
-import testSaveMp.testSaveMp.server.repository.UserRepository;
+import testSaveMp.testSaveMp.repository.CategoryRepository;
+import testSaveMp.testSaveMp.repository.ItemRepository;
+import testSaveMp.testSaveMp.repository.UserRepository;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -35,7 +35,7 @@ public class WebServiceImpl implements WebService {
 
     @Override
     public void saveUser(User user) {
-        UserModel userModel = new UserModel();
+        TelegramUserModel userModel = new TelegramUserModel();
         userModel.setUserId(user.getId());
         userModel.setName(user.getFirstName());
         userRep.save(userModel);

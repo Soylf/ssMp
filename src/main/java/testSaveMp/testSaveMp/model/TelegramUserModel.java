@@ -7,11 +7,10 @@ import lombok.Setter;
 @NoArgsConstructor
 @Entity
 @Setter
-@Table(name = "users")
-public class UserModel {
+@Table(name = "telegram_users")
+public class TelegramUserModel {
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    private Long id;
-    private String name;
     private Long userId;
+    private String name;
+    private boolean isActive = true;
 }

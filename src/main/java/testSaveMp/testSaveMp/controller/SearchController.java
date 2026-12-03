@@ -1,11 +1,11 @@
-package testSaveMp.testSaveMp.server.controller;
+package testSaveMp.testSaveMp.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import testSaveMp.testSaveMp.model.dto.ItemDto;
-import testSaveMp.testSaveMp.server.service.web.WebService;
+import testSaveMp.testSaveMp.service.web.WebService;
 
 import java.util.List;
 

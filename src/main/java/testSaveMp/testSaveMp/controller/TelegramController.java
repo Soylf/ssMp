@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.controller;
+package testSaveMp.testSaveMp.controller;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -18,7 +18,7 @@ import org.telegram.telegrambots.meta.api.objects.replykeyboard.InlineKeyboardMa
 import org.telegram.telegrambots.meta.api.objects.replykeyboard.buttons.InlineKeyboardButton;
 import org.telegram.telegrambots.meta.exceptions.TelegramApiException;
 import testSaveMp.testSaveMp.config.BotConfig;
-import testSaveMp.testSaveMp.server.service.web.WebService;
+import testSaveMp.testSaveMp.service.web.WebService;
 
 import java.io.File;
 import java.time.LocalTime;

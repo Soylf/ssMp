@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.repository;
+package testSaveMp.testSaveMp.repository;
 
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

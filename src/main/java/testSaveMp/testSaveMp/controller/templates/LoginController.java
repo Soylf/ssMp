@@ -1,4 +1,4 @@
-package testSaveMp.testSaveMp.server.controller.templates;
+package testSaveMp.testSaveMp.controller.templates;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
