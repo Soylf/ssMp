@@ -8,6 +8,9 @@ import testSaveMp.testSaveMp.model.UserRole;
 import testSaveMp.testSaveMp.repository.UserRepository;
 import testSaveMp.testSaveMp.repository.UserRoleRepository;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Service
 @AllArgsConstructor
 public class SecurityServiceImpl{
@@ -17,6 +20,10 @@ public class SecurityServiceImpl{
     public void initialize(String name, String password, String role) {
         saveUser(name, password, role);
     }
+    public List<User> initialize() {
+        return getUsers();
+    }
+
 
     private void saveUser(String name, String password, String role) {
         User newUser = new User();
@@ -29,6 +36,11 @@ public class SecurityServiceImpl{
             throw new BadRequestException("Что-то пошло не так");
         }
     }
+
+    private List<User> getUsers() {
+        return new ArrayList<>(userRepository.findAll());
+    }
+
     private UserRole checkRole(String role) {
         boolean checker = roleRepository.existsByRole(role);
         if(checker) {
@@ -37,6 +49,7 @@ public class SecurityServiceImpl{
             return saveRole(role);
         }
     }
+
     private UserRole saveRole(String role) {
         UserRole newRole = new UserRole();
         newRole.setRole(role);
