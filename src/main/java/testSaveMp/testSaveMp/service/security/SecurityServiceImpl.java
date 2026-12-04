@@ -15,7 +15,7 @@ public class SecurityServiceImpl{
     private final UserRoleRepository roleRepository;
 
     public void initialize(String name, String password, String role) {
-
+        saveUser(name, password, role);
     }
 
     private void saveUser(String name, String password, String role) {
