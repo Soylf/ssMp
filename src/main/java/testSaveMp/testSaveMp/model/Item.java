@@ -23,7 +23,7 @@ public class Item {
     private String name;
     private String description;
     private String itemLink;
-    private LocalDateTime data = LocalDate.now().atStartOfDay();
+    private LocalDateTime createdAt = LocalDate.now().atStartOfDay();
     @ManyToOne
     @JoinColumn(name = "category_id")
     private Category category;

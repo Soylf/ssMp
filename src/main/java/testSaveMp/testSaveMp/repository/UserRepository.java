@@ -1,8 +1,7 @@
 package testSaveMp.testSaveMp.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import testSaveMp.testSaveMp.model.TelegramUserModel;
+import testSaveMp.testSaveMp.model.User;
 
-public interface UserRepository extends JpaRepository<TelegramUserModel, Long> {
-    boolean existsByUserId(Long userId);
+public interface UserRepository extends JpaRepository<User,Long> {
 }

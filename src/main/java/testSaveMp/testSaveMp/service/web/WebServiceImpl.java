@@ -11,7 +11,7 @@ import testSaveMp.testSaveMp.model.TelegramUserModel;
 import testSaveMp.testSaveMp.model.dto.ItemDto;
 import testSaveMp.testSaveMp.repository.CategoryRepository;
 import testSaveMp.testSaveMp.repository.ItemRepository;
-import testSaveMp.testSaveMp.repository.UserRepository;
+import testSaveMp.testSaveMp.repository.TelegramUserRepository;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -24,7 +24,7 @@ import java.util.stream.Collectors;
 public class WebServiceImpl implements WebService {
     private final int PAGE_SIZE = 5;
     private final int PAGE_SIZE_WEB = 6;
-    private final UserRepository userRep;
+    private final TelegramUserRepository userRep;
     private final ItemRepository itemRep;
     private final CategoryRepository categoryRep;
 
@@ -70,7 +70,6 @@ public class WebServiceImpl implements WebService {
             itemDto.setName(i.getName());
             itemDto.setDescription(i.getDescription());
             itemDto.setFileLink(i.getItemLink());
-            itemDto.setData(i.getData());
             itemDto.setCategory(i.getCategory().getName());
             itemDos.add(itemDto);
         }
