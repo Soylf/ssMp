@@ -30,13 +30,19 @@ public class SecurityServiceImpl{
         }
     }
     private UserRole checkRole(String role) {
-
+        boolean checker = roleRepository.existsByName(role);
+        if(checker) {
+            return new UserRole(role);
+        }else {
+            return saveRole(role);
+        }
     }
-    private void saveRole(String role) {
+    private UserRole saveRole(String role) {
         UserRole newRole = new UserRole();
         newRole.setRole(role);
         try {
             roleRepository.save(newRole);
+            return newRole;
         }catch (RuntimeException e) {
             throw new BadRequestException("Что-то пошло не так");
         }
