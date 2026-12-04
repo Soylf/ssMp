@@ -30,7 +30,7 @@ public class SecurityServiceImpl{
         }
     }
     private UserRole checkRole(String role) {
-        boolean checker = roleRepository.existsByName(role);
+        boolean checker = roleRepository.existsByRole(role);
         if(checker) {
             return new UserRole(role);
         }else {
