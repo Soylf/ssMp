@@ -1,3 +1,4 @@
+const API_URL = "http://localhost:8080/search";
 document.addEventListener('DOMContentLoaded', () => {
   const searchInput = document.getElementById('description');
   const overlay = document.querySelector('.overlay');
@@ -87,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function fetchItems(msg, category) {
     try {
-      const response = await fetch(`/search?msg=${encodeURIComponent(msg)}&category=${encodeURIComponent(category)}`);
+      const response = await fetch(`${API_URL}?msg=${encodeURIComponent(msg)}&category=${encodeURIComponent(category)}`);
       if (!response.ok) throw new Error('Сетевая ошибка');
       const items = await response.json();
 

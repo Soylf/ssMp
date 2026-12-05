@@ -59,11 +59,12 @@ public class DownloadServiceImpl implements DownloadService{
         File parentDir = destinationFile.getParentFile();
         if (!parentDir.exists()) {
             boolean created = parentDir.mkdirs();
+            System.out.println("Путь создан - "+created);
             if (!created) {
                 throw new IOException("Не удалось создать директорию: " + parentDir.getAbsolutePath());
             }
         }
-        multipartFile.transferTo(destinationFile);
+        multipartFile.transferTo(destinationFile.getAbsoluteFile().toPath().normalize());
 
         return absolutePath + "/" + fileName;
     }

@@ -1,3 +1,4 @@
+const API_URL = "http://localhost:8080/download";
 document.addEventListener('DOMContentLoaded', function () {
   const input = document.getElementById('categoryInput');
   const suggestionsBox = document.getElementById('suggestions');
@@ -15,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
         return;
       }
 
-      fetch(`/download?query=${encodeURIComponent(query)}`)
+      fetch(`${API_URL}?query=${encodeURIComponent(query)}`)
         .then(response => response.json())
         .then(data => {
           suggestionsBox.innerHTML = '';

@@ -1,3 +1,4 @@
+const API_URL = "http://localhost:8080/download";
 document.addEventListener('DOMContentLoaded', function () {
   async function uploadFile() {
     const fileInput = document.getElementById('fileInput');
@@ -17,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
     formData.append("category", category);
 
     try {
-      const response = await fetch('/download', {
+      const response = await fetch(API_URL, {
         method: 'POST',
         body: formData
       });
