@@ -56,11 +56,11 @@
 }
 
 .item-card {
-  background-color: #2b2e3b;
-  border: 1px solid #3a3d4d;
+  background-color: #715885;
+  border: 1px solid rgb(27 20 44 / 0.6);
   border-radius: calc(0.625rem * var(--scale-factor));
   padding: calc(0.8rem * var(--scale-factor));
-  color: #e0e0e0;
+  color: #f3e7ff;
   text-align: center;
   font-size: calc(0.9rem * var(--scale-factor));
   cursor: pointer;
@@ -77,12 +77,12 @@
 
 .item-card:hover {
   transform: scale(1.05);
-  box-shadow: 0 0 15px #2196f3;
+  box-shadow: 0 0 15px rgb(145 120 255 / 0.85);
 }
 
 .item-card.active {
   transform: scale(1.1);
-  box-shadow: 0 0 25px #2196f3;
+  box-shadow: 0 0 25px rgb(105 100 255 / 0.95);
   z-index: 15;
 }
 
@@ -102,7 +102,7 @@
   max-height: calc(120px * var(--scale-factor));
   margin-bottom: calc(0.625rem * var(--scale-factor));
   border-radius: calc(0.375rem * var(--scale-factor));
-  background-color: black;
+  background-color: #17161e;
   object-fit: cover;
 }
 
@@ -127,7 +127,7 @@
 }
 
 #modal-player {
-  background: #1f2129;
+  background: #343c5e;
   padding: calc(2vh * var(--scale-factor)) calc(2vw * var(--scale-factor));
   border-radius: calc(1.5rem * var(--scale-factor));
   max-width: calc(80vw * var(--scale-factor));
@@ -145,13 +145,13 @@
   background: transparent;
   border: none;
   font-size: calc(2.8rem * var(--scale-factor));
-  color: #ccc;
+  color: rgb(207 200 255 / 0.6);
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
 #modal-player .close-btn:hover {
-  color: #fff;
+  color: #f3e7ff;
 }
 
 #modal-player video,

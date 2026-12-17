@@ -3,7 +3,7 @@
   top: 20px;
   left: 20px;
   font-size: 26px;
-  color: #ffffff;
+  color: #f3e7ff;
   cursor: pointer;
   z-index: 100;
 }
@@ -12,10 +12,10 @@
   position: absolute;
   top: 60px;
   left: 20px;
-  background-color: #2b2e3b;
+  background-color: #06062c;
   padding: 15px 20px;
   border-radius: 10px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 6px 20px rgb(20 22 23 / 0.4);
   display: none;
   z-index: 99;
 }
@@ -28,7 +28,7 @@
 
 .side-menu li {
   margin: 10px 0;
-  color: #e0e0e0;
+  color: #f3e7ff;
   font-size: 16px;
   cursor: pointer;
   display: flex;

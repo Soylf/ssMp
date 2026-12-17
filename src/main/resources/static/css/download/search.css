@@ -9,8 +9,8 @@
 .category-wrapper input[type="text"] {
   width: 100%;
   padding: 10px 12px;
-  background-color: #2b2e3b;
-  border: 1px solid #3a3d4d;
+  background-color: rgb(190 180 255 / 0.6);
+  border: 1px solid #585e85;
   border-radius: 8px;
   color: #e0e0e0;
   font-size: 14px;
@@ -19,12 +19,12 @@
 }
 
 .category-wrapper input[type="text"]::placeholder {
-  color: rgba(224, 224, 224, 0.6);
+  color: rgb(190 180 255 / 0.6);
 }
 
 .category-wrapper input[type="text"]:focus {
-  border-color: #2196F3;
-  background-color: #2f3246;
+  border-color: rgb(145 120 255 / 0.85);
+  background-color: #17161e;
   outline: none;
 }
 
@@ -35,8 +35,8 @@
   width: 100%;
   max-height: 140px;
   overflow-y: auto;
-  background-color: #2b2e3b;
-  border: 1px solid #3a3d4d;
+  background-color: rgb(100 91 203);
+  border: 1px solid rgb(96 89 159 / 0.6);
   border-top: none;
   border-radius: 0 0 8px 8px;
   color: #e0e0e0;
@@ -53,6 +53,6 @@
 }
 
 .category-wrapper #suggestions div:hover {
-  background-color: #3a3d4d;
+  background-color: rgb(239 180 255 / 0.6);
   color: #ffffff;
 }

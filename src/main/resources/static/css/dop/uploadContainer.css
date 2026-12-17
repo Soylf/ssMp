@@ -1,8 +1,8 @@
 .upload-container {
-  background-color: #1f2129;
+  background-color: #362342;
   border-radius: 15px;
   padding: 40px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 10px 30px rgb(10 10 78);
   text-align: center;
   max-width: 400px;
   width: 90%;
@@ -12,7 +12,7 @@
   font-family: 'Playfair Display', serif;
   font-size: 24px;
   margin-bottom: 20px;
-  color: #ffffff;
+  color: #b1a0ff;
 }
 
 .upload-container label {
@@ -20,7 +20,7 @@
   text-align: left;
   margin-top: 15px;
   margin-bottom: 5px;
-  color: #cfcfcf;
+  color: #f3e7ff;
   font-weight: 600;
   font-size: 14px;
 }
@@ -29,10 +29,10 @@
 .upload-container input[type="password"] {
   width: 100%;
   padding: 10px;
-  background-color: #2b2e3b;
-  border: 1px solid #3a3d4d;
+  background-color: rgb(118 74 143 / 0.7);
+  border: 1px solid rgb(190 180 255 / 0.6);
   border-radius: 8px;
-  color: #e0e0e0;
+  color: #f3e7ff;
   font-size: 14px;
   margin-bottom: 15px;
   box-sizing: border-box;
@@ -41,14 +41,14 @@
 
 .upload-container input[type="text"]:focus,
 .upload-container input[type="password"]:focus {
-  border-color: #2196F3;
+  border-color: #6e21f3;
   outline: none;
 }
 
 .upload-container button {
             width: 100%;
             padding: 10px;
-            background-color: #2196F3;
+            background-color: #4a187c;
             color: #fff;
             border: none;
             border-radius: 8px;
@@ -58,5 +58,5 @@
 }
 
 .upload-container button:hover {
-            background-color: #1976D2;
+            background-color: #8054dd;
         }

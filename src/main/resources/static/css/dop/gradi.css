@@ -24,21 +24,21 @@
 
 .blue-layer {
   background:
-    radial-gradient(circle at 20% 30%, rgba(100, 180, 255, 0.95) 0%, transparent 60%),
-    radial-gradient(circle at 45% 50%, rgba(140, 210, 255, 0.8) 10%, transparent 70%),
-    radial-gradient(circle at 70% 40%, rgba(200, 240, 255, 0.6) 20%, transparent 75%),
-    radial-gradient(circle at 85% 80%, rgba(150, 220, 255, 0.7) 15%, transparent 65%);
+    radial-gradient(circle at 20% 30%, rgb(105 100 255 / 0.95) 0%, transparent 60%),
+    radial-gradient(circle at 45% 50%, rgb(161 140 255 / 0.8) 10%, transparent 70%),
+    radial-gradient(circle at 70% 40%, rgb(207 200 255 / 0.6) 20%, transparent 75%),
+    radial-gradient(circle at 85% 80%, rgb(164 150 255 / 0.7) 15%, transparent 65%);
   filter:
-    drop-shadow(0 0 25px rgba(120, 210, 255, 0.85))
-    drop-shadow(0 0 40px rgba(180, 230, 255, 0.6));
+    drop-shadow(0 0 25px rgb(145 120 255 / 0.85))
+    drop-shadow(0 0 40px rgb(190 180 255 / 0.6));
   opacity: 0.9;
   animation: icebergGlow 20s ease-in-out infinite alternate;
 }
 
 .red-layer {
   background:
-    radial-gradient(circle at 80% 70%, rgba(200, 20, 20, 0.7) 0%, transparent 70%),
-    radial-gradient(circle at 60% 40%, rgba(255, 40, 40, 0.5) 10%, transparent 60%);
+    radial-gradient(circle at 80% 70%, rgb(200 20 116 / 0.7) 0%, transparent 70%),
+    radial-gradient(circle at 60% 40%, rgb(255 40 244 / 0.5) 10%, transparent 60%);
   animation-name: redPulse;
   animation-duration: 20s;
   animation-timing-function: ease-in-out;
@@ -51,14 +51,14 @@
 @keyframes icebergGlow {
   0%, 100% {
     filter:
-      drop-shadow(0 0 25px rgba(120, 210, 255, 0.85))
-      drop-shadow(0 0 40px rgba(180, 230, 255, 0.6));
+      drop-shadow(0 0 25px rgb(129 120 255 / 0.85))
+      drop-shadow(0 0 40px rgb(239 180 255 / 0.6));
     opacity: 0.85;
   }
   50% {
     filter:
-      drop-shadow(0 0 45px rgba(160, 245, 255, 1))
-      drop-shadow(0 0 60px rgba(200, 255, 255, 0.85));
+      drop-shadow(0 0 45px rgb(177 160 255))
+      drop-shadow(0 0 60px rgb(235 200 255 / 0.85));
     opacity: 1;
   }
 }
@@ -66,7 +66,7 @@
 @keyframes redPulse {
   0%, 100% {
     opacity: 0.3;
-    filter: drop-shadow(0 0 10px rgba(255, 40, 40, 0.4));
+    filter: drop-shadow(0 0 10px rgb(255 40 237 / 0.4));
     transform: scale(1);
   }
   50% {

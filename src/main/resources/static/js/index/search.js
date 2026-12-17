@@ -1,6 +1,7 @@
-const API_URL = "http://localhost:8080/search";
 document.addEventListener('DOMContentLoaded', () => {
+  const API_URL = "http://localhost:8080/search";
   const searchInput = document.getElementById('description');
+  const searchBtn = document.getElementById('search-btn');
   const overlay = document.querySelector('.overlay');
   const container = document.querySelector('.results-container');
   const pyramid = document.querySelector('.item-pyramid');
@@ -10,14 +11,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let activeCard = null;
 
+  function handleSearch() {
+    const msg = searchInput.value.trim();
+    if (msg === '') return;
+    const category = localStorage.getItem('category') || '';
+    fetchItems(msg, category);
+  }
+
   searchInput.addEventListener('keypress', (e) => {
     if (e.key === 'Enter') {
-      const msg = searchInput.value.trim();
-      if (msg === '') return;
-      const category = localStorage.getItem('category') || '';
-      fetchItems(msg, category);
+      handleSearch();
     }
   });
+  searchBtn.addEventListener('click', handleSearch);
 
   overlay.addEventListener('click', (e) => {
     if (!container.contains(e.target)) {
